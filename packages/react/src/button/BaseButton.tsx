@@ -49,6 +49,10 @@ export type BaseButtonProps = PropsWithChildren<{
 	tabIndex?: NativeButtonProps['tabIndex'];
 	/** The `type` attribute of the button. */
 	type?: NativeButtonProps['type'];
+	/** The `name` attribute of the button. */
+	name?: NativeButtonProps['name'];
+	/** The `value` attribute of the button. */
+	value?: NativeButtonProps['value'];
 }>;
 
 export const BaseButton = forwardRef<HTMLButtonElement, BaseButtonProps>(

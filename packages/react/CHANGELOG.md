@@ -1,5 +1,11 @@
 # @ag.ds-next/react
 
+## 1.36.1
+
+### Patch Changes
+
+- 47fca50f14b: button: support name and value native props
+
 ## 1.36.0
 
 ### Minor Changes
