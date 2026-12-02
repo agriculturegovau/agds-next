@@ -1,5 +1,11 @@
 # @ag.ds-next/docs
 
+## 0.19.4
+
+### Patch Changes
+
+- 37248fe5d5a: docs: add release notes for v1.36.1
+
 ## 0.19.3
 
 ### Patch Changes
