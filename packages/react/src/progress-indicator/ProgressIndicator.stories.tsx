@@ -4,7 +4,7 @@ import {
 	ProgressIndicatorItem,
 	ProgressIndicatorItemWithLevelTwoItems,
 } from './utils';
-import { ProgressIndicator } from './index';
+import { ProgressIndicator, type ProgressIndicatorProps } from './index';
 
 const meta: Meta<typeof ProgressIndicator> = {
 	title: 'forms/ProgressIndicator',
@@ -67,7 +67,7 @@ export const OnBodyAlt: Story = {
 	},
 	render: (props) => (
 		<Box background="bodyAlt" padding={1.5}>
-			<ProgressIndicator {...props} />
+			<ProgressIndicator {...(props as ProgressIndicatorProps)} />
 		</Box>
 	),
 };
